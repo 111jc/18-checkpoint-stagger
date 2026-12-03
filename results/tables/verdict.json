@@ -1,0 +1,20 @@
+[
+  {
+    "cap": 4,
+    "base": "serial",
+    "complete": true,
+    "age_screen": true,
+    "fair": true,
+    "substantive_gain": false,
+    "qualifies": false
+  },
+  {
+    "cap": 16,
+    "base": "freq",
+    "complete": true,
+    "age_screen": true,
+    "fair": true,
+    "substantive_gain": false,
+    "qualifies": false
+  }
+]

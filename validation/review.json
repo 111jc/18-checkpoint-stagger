@@ -1,0 +1,96 @@
+{
+  "original": {
+    "cells": 84,
+    "complete": 84,
+    "complete_by_policy": {
+      "async": 12,
+      "coord": 12,
+      "even": 12,
+      "freq": 12,
+      "random": 12,
+      "serial": 12,
+      "sync": 12
+    },
+    "failed_with_first_victim_not_ready": 0,
+    "max_observed_update_age": 18,
+    "noninitial_loads": 252,
+    "observed_state_checks": 19662,
+    "observed_update_loss_checks": 18822,
+    "outcomes": {
+      "success": 84
+    },
+    "paired_intervals_recomputed": 128,
+    "wall_pass_complete": 83
+  },
+  "pilot": {
+    "cells": 14,
+    "complete": 14,
+    "complete_by_policy": {
+      "async": 2,
+      "coord": 2,
+      "even": 2,
+      "freq": 2,
+      "random": 2,
+      "serial": 2,
+      "sync": 2
+    },
+    "failed_with_first_victim_not_ready": 0,
+    "max_observed_update_age": 18,
+    "noninitial_loads": 42,
+    "observed_state_checks": 3243,
+    "observed_update_loss_checks": 3103,
+    "outcomes": {
+      "success": 14
+    },
+    "paired_intervals_recomputed": 0,
+    "wall_pass_complete": null
+  },
+  "repeat": {
+    "cells": 84,
+    "complete": 20,
+    "complete_by_policy": {
+      "async": 3,
+      "coord": 1,
+      "even": 3,
+      "freq": 3,
+      "random": 4,
+      "serial": 4,
+      "sync": 2
+    },
+    "failed_with_first_victim_not_ready": 64,
+    "max_observed_update_age": 18,
+    "noninitial_loads": 60,
+    "observed_state_checks": 9283,
+    "observed_update_loss_checks": 8891,
+    "outcomes": {
+      "RuntimeError: fault target unavailable on fixed calendar": 64,
+      "success": 20
+    },
+    "paired_intervals_recomputed": 0,
+    "wall_pass_complete": 14
+  },
+  "spacing": {
+    "cells": 42,
+    "complete": 36,
+    "complete_by_policy": {
+      "async": 5,
+      "coord": 4,
+      "even": 5,
+      "freq": 5,
+      "random": 6,
+      "serial": 6,
+      "sync": 5
+    },
+    "failed_with_first_victim_not_ready": 6,
+    "max_observed_update_age": 18,
+    "noninitial_loads": 108,
+    "observed_state_checks": 28745,
+    "observed_update_loss_checks": 28367,
+    "outcomes": {
+      "RuntimeError: fault target unavailable on fixed calendar": 6,
+      "success": 36
+    },
+    "paired_intervals_recomputed": 0,
+    "wall_pass_complete": 9
+  }
+}

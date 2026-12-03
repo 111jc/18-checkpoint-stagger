@@ -1,0 +1,154 @@
+{
+  "en": {
+    "pdf_sha256": "5ccf3279863dc587ea4f27e925f2537c8f95e91446c1042f479c344da6599dad",
+    "pages": [
+      {
+        "page": 1,
+        "text_chars": 4946,
+        "word_bounds_pt": [
+          49.0,
+          53.4,
+          563.1,
+          718.9
+        ],
+        "ink_fraction": 0.095,
+        "raster_sha256": "bf4517ce3c06b572db0e6a90a8a26fed7a4ca2b87dfab20923c5d01f7c2e17d8"
+      },
+      {
+        "page": 2,
+        "text_chars": 5340,
+        "word_bounds_pt": [
+          49.0,
+          52.9,
+          563.1,
+          718.9
+        ],
+        "ink_fraction": 0.0921,
+        "raster_sha256": "0c822eb7e0bb52d5fdce3dd106a72672b7dbe85a5968224cb428b5d8618dcd81"
+      },
+      {
+        "page": 3,
+        "text_chars": 4812,
+        "word_bounds_pt": [
+          49.0,
+          52.9,
+          563.1,
+          718.9
+        ],
+        "ink_fraction": 0.0809,
+        "raster_sha256": "09c8c128ab089ad44c5d073281aa5efb15d9822952c0ea9cbb77a1a4e76c729d"
+      },
+      {
+        "page": 4,
+        "text_chars": 5052,
+        "word_bounds_pt": [
+          49.0,
+          51.4,
+          563.1,
+          718.9
+        ],
+        "ink_fraction": 0.0788,
+        "raster_sha256": "82036c7a8e1ba7ac7c5cc2ac737614da09451ccaa0ee2bedf3669519bef19163"
+      }
+    ],
+    "author": "Jiacong Liang",
+    "title": "Checkpoint Staggering for Concurrent Training Jobs under a Bounded Recovery Age",
+    "embedded_fonts": {
+      "TimesNewRomanPSMT": "ttf",
+      "TimesNewRomanPS-BoldItalicMT": "ttf",
+      "TimesNewRomanPS-BoldMT": "ttf",
+      "CMSY9": "cff",
+      "CMR9": "cff",
+      "CMMI9": "cff",
+      "TimesNewRomanPS-ItalicMT": "ttf",
+      "CourierNewPSMT": "ttf",
+      "CMMI10": "cff",
+      "CMMI7": "cff",
+      "CMR10": "cff",
+      "CMEX10": "cff",
+      "CMSY10": "cff",
+      "CMR7": "cff",
+      "CMMI8": "cff",
+      "BitstreamVeraSans-Roman": "ttf",
+      "BitstreamVeraSans-Bold": "ttf"
+    },
+    "render_dpi": 115
+  },
+  "zh": {
+    "pdf_sha256": "70edc3c21f5a9895e8934d1c069dde5c898541e7faf168e669298775405c7969",
+    "pages": [
+      {
+        "page": 1,
+        "text_chars": 2360,
+        "word_bounds_pt": [
+          49.0,
+          54.2,
+          570.2,
+          719.6
+        ],
+        "ink_fraction": 0.1047,
+        "raster_sha256": "301704e5620929e00cbcb4380bb1f1ad5771de673723575fa0fbd35b1158027e"
+      },
+      {
+        "page": 2,
+        "text_chars": 2800,
+        "word_bounds_pt": [
+          49.0,
+          52.2,
+          570.2,
+          718.9
+        ],
+        "ink_fraction": 0.0907,
+        "raster_sha256": "8ad0ccd3cdbcbb6a5d1efc3ed4beeb7f44cc4ecd150179b9329f59596f032582"
+      },
+      {
+        "page": 3,
+        "text_chars": 2370,
+        "word_bounds_pt": [
+          43.3,
+          50.4,
+          563.0,
+          684.4
+        ],
+        "ink_fraction": 0.0927,
+        "raster_sha256": "4315ce4379abb7b5f149d6cacade1cbe97e629f111f8a090b59e82489eb61a2c"
+      },
+      {
+        "page": 4,
+        "text_chars": 1676,
+        "word_bounds_pt": [
+          49.0,
+          50.4,
+          563.1,
+          195.4
+        ],
+        "ink_fraction": 0.0208,
+        "raster_sha256": "0ce456169f953751c0f8ca4d8a231d5c497e3133f7b983f0a11fa80bd13b0d58"
+      }
+    ],
+    "author": "Jiacong Liang",
+    "title": "\u6709\u754c\u6062\u590d\u5e74\u9f84\u4e0b\u7684\u591a\u4f5c\u4e1a\u68c0\u67e5\u70b9\u9519\u5cf0\u4fdd\u5b58",
+    "embedded_fonts": {
+      "SimSun": "ttf",
+      "TimesNewRomanPSMT": "ttf",
+      "SimHei": "ttf",
+      "TimesNewRomanPS-BoldMT": "ttf",
+      "CMSY9": "cff",
+      "CMR9": "cff",
+      "CMMI9": "cff",
+      "TimesNewRomanPS-ItalicMT": "ttf",
+      "KaiTi": "ttf",
+      "CourierNewPSMT": "ttf",
+      "CMMI10": "cff",
+      "CMMI7": "cff",
+      "CMR10": "cff",
+      "CMEX10": "cff",
+      "CMSY10": "cff",
+      "CMR7": "cff",
+      "CMMI8": "cff",
+      "BitstreamVeraSans-Roman": "ttf",
+      "BitstreamVeraSans-Bold": "ttf"
+    },
+    "render_dpi": 115
+  }
+}

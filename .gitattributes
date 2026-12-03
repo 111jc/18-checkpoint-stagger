@@ -1,0 +1,4 @@
+# Preserve the exact bytes signed by the release manifest on all platforms.
+* -text
+*.pdf binary
+*.png binary

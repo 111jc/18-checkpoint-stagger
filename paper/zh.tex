@@ -1,0 +1,103 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{xeCJK}
+\IfFontExistsTF{SimSun}{
+  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi,BoldItalicFont=SimHei]{SimSun}
+  \setCJKsansfont{SimHei}
+  \setCJKmonofont{SimSun}
+}{
+  \setCJKmainfont{FandolSong-Regular}[BoldFont=FandolSong-Bold,ItalicFont=FandolKai-Regular]
+  \setCJKsansfont{FandolHei-Regular}
+  \setCJKmonofont{FandolFang-Regular}
+}
+\newcommand{\bi}[2]{#2}
+\input{common}
+\AtBeginDvi{\special{pdf:docinfo << /Author (Jiacong Liang) /Title <FEFF6709754C6062590D5E749F844E0B7684591A4F5C4E1A68C067E570B995195CF04FDD5B58> /Subject (Technical report v1.0.0, Chinese edition) >>}}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\IEEEkeywordsname}{关键词}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\tablename}{表}
+\renewcommand{\figurename}{图}
+\begin{document}
+\title{有界恢复年龄下的多作业检查点错峰保存}
+\author{\IEEEauthorblockN{梁家聪（Jiacong Liang）}\IEEEauthorblockA{技术报告，版本 1.0.0}}
+\maketitle
+\begin{abstract}
+两个训练作业单独运行时，即使各自采用合理的保存周期，共享存储时仍可能相互阻塞。本文测量错峰写入节约的前台时间，以及故障使作业回滚后必须重做的训练。两个可重启的 CPU 训练进程共用一个限速的本地 NVMe 卷，各自必须提交 96 次更新，最多允许领先最近提交点 18 步。在原始批次的 \V{total-runs} 轮实测和 \V{total-restores} 次进程重启中，4 MiB/s 带宽下，协调策略将两作业累计保存停顿从 \V{pause_s/4/sync} 降至 \V{pause_s/4/coord} 槽秒，平均重算却从 \V{lost_steps/4/sync} 增至 \V{lost_steps/4/coord} 步。16 MiB/s 下，相应的重算量为 \V{lost_steps/16/sync} 和 \V{lost_steps/16/coord} 步。与预先选定的强对照相比，资源时间的平均配对变化分别为 $\V{delta/slot_pct/4/coord/serial}\%$ 和 $\V{delta/slot_pct/16/coord/freq}\%$，均未达到预设的 5\% 改进门槛。所有观测到的更新都与连续训练一致。在干净环境沿用同一墙钟故障日历复测，仅 \V{repeat-cells} 轮中的 \V{repeat-complete} 轮完整完成。Lean 证明和真实进程终止试验分别检验了版本选择和恢复轨迹。
+\end{abstract}
+\begin{IEEEkeywords}
+检查点调度，故障恢复，共享存储，训练可复现性
+\end{IEEEkeywords}
+
+\section{引言}
+Llama 3 在一段为期 54 天的预训练中经历了 466 次中断，其中 419 次出乎预期 \cite{llama}。单次快照写得多快，只能回答恢复问题的一部分。如果上一版快照尚在写入时作业仍继续训练，下次故障可能抹去这段进展。反过来，一次较长的存储传输也可能与有效训练重叠，几乎不增加作业耗时。对 40 个生产训练作业的遥测同样区分了后台写回时间与加速器空闲时间 \cite{lockwood}。
+
+本文研究在允许的恢复窗口内移动写请求，能否减少完成同量正确更新所需的资源时间。固定更新流和故障时间表后，可以分别观察累计前台停顿、单次长停顿和故障重算。用成对对照分别考察阻塞方式、相位和写入顺序，七种策略未覆盖全部因素组合。独立故障矩阵检验新旧快照的可见性及恢复后的轨迹。本文的贡献是在有界条件下交付可执行比较和逐步状态核对，并用实测反例检验错峰对长停顿与重算是否普遍有利。
+
+\section{相关工作}
+H\'erault 等分析了多个 HPC 应用共享存储时的干扰，联合安排检查点间隔和 I/O 访问 \cite{herault}。Xiang 等用争用感知和分布式准入机制为虚拟机分配可靠性资源 \cite{xiang}。跨作业协调已有明确先例。本文在限定可丢失训练进展的条件下，将周期请求的有序写入和依据实测带宽的准入策略直接比较。
+
+CheckFreq 将快照与训练流水化，保存输入迭代器，并根据运行观测调节频率 \cite{checkfreq}。PyTorch Distributed Checkpoint 提供暂存与异步保存接口 \cite{dcp}。PCcheck 支持同一训练作业内部多个持久化检查点并发写入 \cite{pccheck}。本文为所有策略统一设置每作业一个不可变暂存缓冲。局部调频对照借鉴 CheckFreq 的调频与重叠思想，其执行路径与作者的加速器实现有差异。Checkmate 将梯度组播到独立的 CPU 影子集群，由后者维护模型 \cite{checkmate}。其额外网络与计算资源超出了本地磁盘对照的预算。
+
+\section{方法}
+\PerformanceTable
+\subsection{确定可恢复的版本}
+工作进程在一次更新结束后把活跃训练状态复制成不可变字节。模型分片包含权重，另一分片包含 Adam 的两组矩数组，并在头部记录步号、样本游标、学习率日程和 PCG64 随机数状态。两个分片头均绑定格式版本、作业标识、步号和本次快照 UUID，并标明各自角色。单个写者在新目录内分块写入，对每个分片执行 \texttt{fsync}，回读后核对 SHA-256。随后写者刷出记录长度与哈希的临时清单，经同目录重命名发布。读者按步号降序检查正式清单，验证角色、身份、长度、哈希和解码出的计数器。新候选无效时回退，没有有效候选则报错。初始第 0 步和最终快照均采用相同协议。
+
+\subsection{决定谁先写}
+记 $a_j$ 为作业 $j$ 已完成的步号减去最新提交步号。所有策略都在 $a_j=A=18$ 时暂停发放新的更新，直到有新快照提交。协调策略根据平均每步时长 $\widehat u_j$、近期快照大小 $S_j$ 和实测写入服务速率 $\widehat b$ 计算以秒计的剩余裕量
+\SlackEquation
+时间与速率均采用指数加权平均，新观测权重为 0.25。初始速率取两个初始快照顺序写入时的总字节数除以总服务时间。服务时间包含限速、校验、回读、文件操作和清单发布。年龄达到 12 步时，作业进入候选集。从第 6 步起，若剩余时间 $(A-a_j)\widehat u_j$ 不超过 $nS_j/\widehat b$，也可申请写入，$n$ 为活跃作业数。在可接受命令的候选进程中，协调器将唯一的写入许可给裕量最小的作业，平局时依次按等待时刻和作业编号排序。其他作业可以继续计算到年龄上限。所有策略都必须等待最后一次写入完成，提交终态才算结束。
+
+\subsection{成本与暴露时间}
+共同起点 $t_0$ 位于两个初始快照提交并装入之后。每个作业槽持续计费至自身终态提交获确认的时刻 $f_j$，进程退出后的停机也计入
+\CostEquation
+$F$ 为首次经过各步号的执行时间，$D$ 为再次经过这些步号的重算时间，$I$ 为每个槽上前台保存停顿区间的并集长度之和，$H$ 包含恢复读取、校验和重建，$B$ 为从退出到再次就绪扣除 $H$ 后的时间，$O$ 为剩余的调度和测量耗时。$I$ 包含冻结、年龄上限阻塞和最后一次提交等待。我们另记回滚时丢弃的原执行时间，将其再加到 $D$ 会重复计费。墙钟暴露时间从最新已提交快照的冻结时刻算起，在下一次收到发布通知或终态确认时取值，也计入停机。若直到重启才发现新版本，则保守地把旧版本的暴露时间延长至该时刻。初始快照的起算时刻截在 $t_0$。
+
+\section{实验设置}
+两作业运行于 AZW SER8，处理器为 8 核 Ryzen 7 8845HS，内存 29.84 GB，共享 HIKSEMI CC500 NVMe SSD 上的 NTFS 卷。环境为 Windows 11 build 26200、Python 3.13.13、NumPy 2.5.4，每个进程使用一个 BLAS 线程。分类器含 128 维输入、128 个 ReLU 隐藏单元、16 个输出类别和 18,432 个可训练权重。固定种子的教师模型为 1,024 个合成样本标注，按批量 64 循环取样，dropout 概率为 0.125。Adam 的矩衰减系数为 0.9 和 0.999，学习率逐步衰减。每次实际更新与状态哈希共用 8 ms 的最低墙钟间隔，不足部分等待，以固定各策略可重叠的计算窗口。两作业每轮未补时的计算加哈希平均耗时 \V{mean-kernel} s。
+
+所有写者按 16 KiB 分块向同一写入时钟预约服务，设置 4 和 16 MiB/s 两个带宽点，每作业文件配额为 12 MiB，计入保留的旧版本和退出时未完成的写入。回读和恢复共用不限速的本地读路径。初始写入、装载和进程启动在 $t_0$ 前平均占 \V{mean-setup} s 墙钟时间，运行中的冷重启全部计费。七种策略使用相同的格式、限速器、上限保护、终态提交和在线测量。Sync 由每个作业在 12 的倍数步独立阻塞保存。初始步相位相同，等待或故障后两个作业的墙钟时刻可能错开。Rand 为每个作业独立从 $[1,12]$ 抽取首次保存相位，随后仍每 12 步阻塞保存。Async 沿用 Sync 的周期网格并允许后台写入。Even 将两个异步作业的首次相位固定在第 6 和第 12 步。FIFO 按周期请求的就绪顺序串行写入。Freq 比较局部服务时间与暂存时间除以 0.05 的结果，取较大值后除以每步时长，向上取整并限制到 $[6,18]$，作为异步保存间隔。Coord 使用式 \eqref{eq:slack}。
+
+开发集使用种子 7，每种策略只运行一个配置。在两个带宽点，开发集上资源时间最短的替代策略分别为 FIFO 和 Freq。独立测试前锁定这两个对照、5\% 的最小有意义收益和每作业 10\% 的非劣界限。测试使用六个新的种子及时间块。各块打乱策略顺序，同块复用两条数据流和同一墙钟故障时间表。先终止一个作业，后对两作业共同发出退出请求，首次故障目标交替。进程在下一个前台命令边界直接退出，此时后台写入仍可能进行。请求到实际退出最长 \V{fault-delay} ms，相关退出最大时差 \V{skew-max} ms。20 s 超时、原始事件与失败结果均保留。
+
+原始批次在两个带宽点分别按同一主机上的六个种子及时间块计算双侧 Student 95\% 区间。百分比变化为各块 $100(R_{\rm Coord}/R_{\rm control}-1)$ 的均值。本地冻结记录早于测试文件，未取得外部时间认证。宣告实际收益需要同时满足平均配对资源时间变化的区间上界不超过 $-5\%$、每个作业时间的区间上界不超过 $+10\%$、状态逐位一致，以及对照双方每轮墙钟年龄均不超过 1.30 s。墙钟条件为实测筛选，更新步数另有硬上限。每轮将两作业实际发生的连续保存停顿汇总，按最近秩法计算 p99。
+
+\section{结果与讨论}
+\LedgerTable
+\subsection{停顿减少时可能增加重算}
+在 4 MiB/s 下，完成并提交相同的 192 步有效更新，Coord 与 Sync 分别花费 \V{slot_s/4/coord} 和 \V{slot_s/4/sync} 槽秒（表~\ref{tab:performance}）。配对差为 $\V{delta/slot_s/4/coord/sync}$ s，95\% 区间为 $\CI{slot_s}{4}{coord}{sync}$。累计前台停顿减少超过一槽秒，平均 p99 却从 \V{p99_ms/4/sync} 增至 \V{p99_ms/4/coord} ms，其配对差区间包含零。相同故障到达时，阻塞中的 Sync 作业积累的未提交更新较少。Coord 每对作业平均多重算 $\V{delta/lost_steps/4/coord/sync}$ 步，95\% 区间为 $\CI{lost_steps}{4}{coord}{sync}$。16 MiB/s 下资源时间差为 $\V{delta/slot_s/16/coord/sync}$ s，区间为 $\CI{slot_s}{16}{coord}{sync}$，Coord 平均多重算 $\V{delta/lost_steps/16/coord/sync}$ 步。两组与 Sync 的比较都同时改变了写入重叠和协调准入。
+
+单独改变相位的作用较小。Rand 相对 Sync 的资源时间在 4 和 16 MiB/s 时分别变化 $\V{delta/slot_s/4/random/sync}$ 和 $\V{delta/slot_s/16/random/sync}$ s。随机首相位改变固定故障到来时可见的版本，也可能在终态附近增加一次保存。在低带宽点，Rand 的平均存储量和累计停顿均增加。六份固定故障时间表不足以给任意随机相位排序。
+
+一对同时退出的作业说明了其中的取舍。4 MiB/s、种子 101 时，共同退出请求在 631 ms 发出。Sync 的作业 0 从第 \V{fault/sync/0/exited_step} 步退回第 \V{fault/sync/0/restored_step} 步，作业 1 从第 \V{fault/sync/1/exited_step} 步退回第 \V{fault/sync/1/restored_step} 步。Coord 的两个作业均推进得更远，但可恢复的快照分别使它们从第 \V{fault/coord/0/exited_step} 步退到第 \V{fault/coord/0/restored_step} 步，以及从第 \V{fault/coord/1/exited_step} 步退到第 \V{fault/coord/1/restored_step} 步。以终态提交为截止点，能把重新走完这些步数的时间计入总成本。
+
+\subsection{与最强可比对照的差值}
+\EffectFigure
+4 MiB/s 下，相对预定对照 FIFO，Coord 的 $R$ 变化 $\V{delta/slot_s/4/coord/serial}$ s，区间为 $\CI{slot_s}{4}{coord}{serial}$，配对百分比区间为 $\CI{slot_pct}{4}{coord}{serial}\%$。16 MiB/s 下，相对 Freq 的差值为 $\V{delta/slot_s/16/coord/freq}$ s，区间为 $\CI{slot_s}{16}{coord}{freq}$，配对百分比区间为 $\CI{slot_pct}{16}{coord}{freq}\%$（图~\ref{fig:effects}）。两组主要对照均满足每作业非劣界限和年龄条件，均未达到收益门槛。16 MiB/s 的测试集上，替代策略中仍是 FIFO 耗时最短，均值 \V{slot_s/16/serial} s。Coord 比它平均慢 $\V{delta/slot_s/16/coord/serial}$ s，区间为 $\CI{slot_s}{16}{coord}{serial}$。该对照按测试结果识别，差值仅作描述。
+
+表~\ref{tab:ledger} 分列丢弃、重算与恢复成本。每轮三次重启的纯文件读取平均合计 \V{mean-read} ms，恢复重建还须重新生成内存中的确定性数据集。在高带宽点，Freq 平均每轮提交 \V{commits/16/freq} 个版本，Coord 为 \V{commits/16/coord} 个。Freq 的重算较少，存储成本较高。两作业最大文件占用为 \V{max-MiB} MiB。所有运行均满足 \V{step-max} 步硬上限。\V{total-runs} 轮中有 \V{guard-passes} 轮通过墙钟筛选。保留的反例来自 4 MiB/s 的 Freq、种子 409，暴露时间达 \V{max_wall_s/4/freq} s，两次单独的写入服务都超过一秒。日志可定位这段延迟，无法将其归因于具体设备或操作系统事件。
+
+主要对照中，4 MiB/s 下两个单作业耗时变化的区间上界分别为 $\V{hi/job0_pct/4/coord/serial}\%$ 和 $\V{hi/job1_pct/4/coord/serial}\%$，16 MiB/s 下为 $\V{hi/job0_pct/16/coord/freq}\%$ 和 $\V{hi/job1_pct/16/coord/freq}\%$。作为补充核算，我们把共同起点之前的全部准备时间也按两个槽计费，两个主要对照的差值变为 $\V{delta/slot_with_setup_s/4/coord/serial}$ 和 $\V{delta/slot_with_setup_s/16/coord/freq}$ s。高带宽点的差值方向会受这笔固定成本影响。
+
+\subsection{恢复正确性}
+\balance
+\RecoveryTable
+全部 \V{total-updates} 次观测到的更新（含重算）的状态摘要和二进制损失，都与对应种子的无中断训练一致。总计 \V{total-checks} 次状态核对还涵盖初始装载、退出、恢复和独立重开的最终快照。在边界试验中，各作业已提交第 4 步并冻结第 8 步。父进程终止一个写者或同时终止两个，随后由全新进程读取存储。在缓冲复用试验中，前台先将原数组原地更新到第 13 步，后台才使用已冻结的字节。表~\ref{tab:recovery} 给出恢复的版本和每次重启后 8 步的结果。分项核对覆盖模型、两组矩、游标、日程、随机数状态和损失。
+
+Lean 4.19.0 通过列表归纳证明，返回的候选已发布，且有两个绑定到同一键的完整分片。第二个定理表明，任意无效前缀之后的首个有效候选均可被选中。真实文件的 $2\times4\times4$ 组合交叉改变发布状态以及模型与优化器分片的存在性、版本和完整性，\V{truth-count} 个结果与 Lean 的求值逐项相同。异版本分片重新计算正确哈希，用于单独检验身份检查。另有 \V{edge-count} 项边界测试，包括配额不足和清单全部缺失时拒绝恢复。定理的实际公理集合均为 \texttt{propext} 和 \texttt{Quot.sound} 的子集。底层存储语义和训练数值一致性由明确的假设及独立实测支持。
+
+\subsection{终审复测中的故障时序}
+干净环境复用了原始种子、请求时刻、策略和带宽。\V{repeat-cells} 轮中仅 \V{repeat-complete} 轮完整完成。有目标作业未就绪时，控制器按约定拒绝这次故障。若仅用幸存运行比较策略，会改变配对样本。另一组独立诊断将第二次请求推迟 2 s，将终点延长至 368 步，每作业保留文件的配额改为 24 MiB。三个新块共 \V{spacing-cells} 轮，完整完成 \V{spacing-complete} 轮。两批分别观测到的 \V{repeat-updates} 和 \V{spacing-updates} 次更新及损失均与连续训练相同，包含中止前的观测。在完成的运行中，两批分别有 \V{repeat-wall-pass} 和 \V{spacing-wall-pass} 轮通过 1.30 s 墙钟筛选。两批数据均单列，原始主要区间沿用冻结的样本。诊断同时改变了工作长度和种子，完成率的变化不能单独归因于故障间隔。
+
+\section{局限}
+本试验的计量单位为一个有节拍的本地进程所占用的作业槽，记录该主机上的资源占用历时。两个相似作业、刻意密集的故障、缓存读和小快照，无法覆盖集群带宽、磁盘控制器缓存、异构作业以及 GPU 空闲成本。每轮只有 16 至 37 个停顿，最近秩 p99 恰好等于样本最大值。六个相邻时间块限制了区间精度。实现信任 SHA-256 和文件刷新，发布依赖同卷重命名的原子可见性，以及终止进程后存储卷仍可用。Windows 断电时的目录持久性、整盘丢失、远端元数据一致性和非确定性 GPU 算子均待验证。一个待执行的预算为两块 GPU、两个独立作业和共享并行文件系统，在两种负载下对两种策略各运行六个配对块，每个配置十分钟，约需八 GPU 小时，另计准备时间。
+
+\section{结论}
+在本机受控共享卷的原始完整批次中，相比阻塞式周期保存，协调异步写入缩短了总资源时间，也增加了同一组故障后的重算。简单的串行写入或局部异步调频已经获得了相当部分的时间收益。测试期间恢复状态始终一致，每次暴露的更新步数始终有界。相对于强对照，实验未证实预设的额外收益。
+
+\section*{作者贡献与 AI 使用}
+梁家聪给出了研究问题与交付要求，并授权本技术报告公开。OpenAI Codex 协助实现代码、执行实验及形式化核验、查阅文献、撰写双语稿和完成发布终审。随文提供源码、事件日志和可执行核验。本版为预印本。
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

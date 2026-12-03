@@ -1,0 +1,16 @@
+{
+  "environment": "fresh venv; system-site-packages disabled",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.13",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "reportlab": "4.4.9",
+    "pillow": "13.0.0",
+    "charset-normalizer": "3.4.7"
+  },
+  "same_host_as_original": true,
+  "processes": 2,
+  "blas_threads_per_process": 1,
+  "source": "fresh source directory with frozen runner, training, storage and verification files"
+}

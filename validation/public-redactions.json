@@ -1,0 +1,382 @@
+{
+  "validation/archive-audit.log": {
+    "field": "log output directory only",
+    "old_sha256": "fa3d4c81188974a3705a7c72536b6c24d52dfd4ded85f51cee9bac3d2f4b1558",
+    "public_sha256": "e17c2107b9a8f57002c4948a1b0affc6b3da4efaa6bdba12c441aa892c54bfbc"
+  },
+  "validation/numpy-build.txt": {
+    "field": "upstream wheel build paths only",
+    "old_sha256": "261e784ed20973bfe114f23a6438cf97dd85589bf6419ba3260c5867c739d747",
+    "public_sha256": "a40837591f5afbf868f81cee41f62633d086ff7b65954758ca3dc43939c4c7f2"
+  },
+  "validation/recovery.json": {
+    "field": "diagnostic strings only",
+    "old_sha256": "a76dfa804f44f6499580f4840c48c8898a9a26b92344585146a6b5c5c7dd5288",
+    "public_sha256": "8b327439781ba66e97fd6ecb6f68b0e444006828e0cde9f337e4485107661398"
+  },
+  "validation/rerun/correctness/recovery.json": {
+    "field": "diagnostic strings only",
+    "old_sha256": "fd15ae5693539b8c3bce27b57a65cb8533420220dcd5b3693c933a9c27985ff2",
+    "public_sha256": "9682e9faab5774047dda07a496efa021dfa34929809851ba7a5082a747f81bc0"
+  },
+  "validation/rerun/raw/test-101-16-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "410c1da5c7790bb7ab2f30a2ce7464bc17418d33a86ada884615e42cd7f64d63",
+    "public_sha256": "4b1551706b18dc466265e0b75a5939a3e8a96ea21bac3c89d844f18ecf0e4da5"
+  },
+  "validation/rerun/raw/test-101-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "53988c88e24511c35ce6fef979fdd68500d968778bc1ed177a488fc461937ca8",
+    "public_sha256": "d1e1d40d32613251e4ae0cd20cc84a1c93c954a8fd44b01dda0b9beb996ad864"
+  },
+  "validation/rerun/raw/test-101-16-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f4a0d4fb2e9c3dc7fac96294e3414ff2408c4dfa8127dafcdb4c7e3e835a7c32",
+    "public_sha256": "b69d95bc31377c5addfab3063411619b34b536b3aba8e7f7fdab0d02f5e63a5b"
+  },
+  "validation/rerun/raw/test-101-16-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "198b230b314fbfb170d80cbe8252f3e64190f2206164ecb454b463b896763c76",
+    "public_sha256": "ebbde7c80bd3a5616a00b00fee54f8ddf991086eacdb354766ac27cf8781ff73"
+  },
+  "validation/rerun/raw/test-101-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "2fb566a968517b710de458bc412ebf69d6ad985ebcad182409b2d03e2bcaa222",
+    "public_sha256": "79aae4c150b7d6ad24898a93667c18dc7e7dd62150a73998e7d149ef7911929f"
+  },
+  "validation/rerun/raw/test-203-16-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "2b0d0e340b2b65902e6222c1422eb558e27a27f44ef2c5e43215249210be848e",
+    "public_sha256": "74c24bcb959c0bac64a08eda1d3bb945d8cad713db00f4b818a05ec4b72ed06b"
+  },
+  "validation/rerun/raw/test-203-16-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "4b70910439ca1f6073a1215b3a3f0a57e1830245b2d8d5e1d3606c714fddf23f",
+    "public_sha256": "22e81e4c5a422fe1a96a58d6fc282ccd183523bca505fc7baefd4dd8a4becd56"
+  },
+  "validation/rerun/raw/test-203-16-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "7b8a9144389f5532f3d62fc9822f2efddfdbe8fe90bc743e75ec58a622b92049",
+    "public_sha256": "5c8451eb8f543dd4ceb7fe91ca0f224df97329c7aa84f9eb3ec63466ad4fdecd"
+  },
+  "validation/rerun/raw/test-203-4-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "151779e5717d7fffbd7acdc4ac3ef36d377b34e80720c465db48097594a63f3c",
+    "public_sha256": "e12d85ffff3c5a65f28e5795f6e3e39d604fb494ccb4700c61ace16165401f12"
+  },
+  "validation/rerun/raw/test-203-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "dc67def9ac595e4d09e62a424590de44fc1333f1376d31ca26c556b307072571",
+    "public_sha256": "65190bb12df7e634e9977f50dd0b97d704bfd75a8cb7689965ed98c38cfd3ce8"
+  },
+  "validation/rerun/raw/test-203-4-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "1ddb1dcec47508a29b17845363894a65c665d69d53e5977c099f90fbb15d4856",
+    "public_sha256": "6124e06925fb0f559f39810d2b295b19771ec4bd4892d62adb5e6d845546e801"
+  },
+  "validation/rerun/raw/test-203-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "9fdb5248cf28cc2343e95eb69a1570ee6db7243bb902edbf9ccc9370878e7e54",
+    "public_sha256": "e429e60a176522c4195de84e7d1393da556ec5e7ac9967ce4ea4e6557b52968a"
+  },
+  "validation/rerun/raw/test-203-4-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "65247e3548e17634e85e7a8dadf5e641d2deda44eaaada83b03a7b800f608750",
+    "public_sha256": "b90cd926523dde40307536b54077253a41c48b44e8454d82b6b37e8969204526"
+  },
+  "validation/rerun/raw/test-203-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "c6a2634267c3f8325ea83b6e6152f514e9cb2204ec24ce5ef68cb01377deb591",
+    "public_sha256": "82e68f28e68de82c54830f64f5b8a2437ec13f0fe7b9a171213e03dc4564b141"
+  },
+  "validation/rerun/raw/test-307-16-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d2ea7480adca2b223c46e07561751a1ff7d888db64f63be6f90c40c1d1a426f9",
+    "public_sha256": "b4bd2a9a55fb3bc1d30324b2295794b5c6f229d501a6cf859ef146fc8a589858"
+  },
+  "validation/rerun/raw/test-307-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "0060585378262153517df02a341a825034c45b5fa58a84f04f35b6a8cc572c14",
+    "public_sha256": "0a9374e490be2d1ed5a7633474658146ec184fe40242d0fd8e84792ee3956943"
+  },
+  "validation/rerun/raw/test-307-16-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "5e801691298c124cbf99a33d093c2db3893fac98d38595c8701a2cd58dc61710",
+    "public_sha256": "25f7482438b272c40ffc218366e0ae7847d266a183a7b7cbc1bd4a170e904d1e"
+  },
+  "validation/rerun/raw/test-307-16-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "3b23c6383a96275c64be187ed9077cac4b43f68ab2b6022c315905d4cc3f4a99",
+    "public_sha256": "12e555d693210bd72a2a9fa53e10bd0167ecce5ca768e564159d586993a8df56"
+  },
+  "validation/rerun/raw/test-307-16-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f605ec431acd1cf430b39decdaed57c879102d10201ce873a6cdcb4a05367adb",
+    "public_sha256": "f7c2eec13ef5b117c4cfd6586be44807fff026ae8f9cfe302738cdc7d9ec5700"
+  },
+  "validation/rerun/raw/test-307-16-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "964425bd82489c5b8c93ef27e155326c61dfcbc9cf865488f346816ad3855253",
+    "public_sha256": "ce85b1696193a742543b5ee1f3ff8837a3e582eb26cbb3b5fb3d82816ca9cb3d"
+  },
+  "validation/rerun/raw/test-307-16-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "65e95b5a5028a5b8e550197b6901cf7954befec0740b5f218fe8d7b7fc1e570c",
+    "public_sha256": "fb50a69706377a60d8ebb2092001066ea2d089dd5a7e4fead0e61c81cd22f349"
+  },
+  "validation/rerun/raw/test-307-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d73434c894f108955f310ceeaf60cb500b388b174121f61c6551947f6f56f921",
+    "public_sha256": "f0a25db88fbbbc875471cf535cad934459fdd9580df0105406c5f57f2def4ced"
+  },
+  "validation/rerun/raw/test-307-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "c1cd706b56c7f86516e2261309d79deddceacc885da6007e4c8d7f5b073f8135",
+    "public_sha256": "b165a2307b5ab2af19bc705d57fdd0df9ee01095a5a9a9b17449fdce3f3a8f9b"
+  },
+  "validation/rerun/raw/test-307-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "1a46e9a3f1387c2c1af6c0b7bb9d8c88c0be344e422b161a19251ed38924f576",
+    "public_sha256": "df90da813bbf048df820f9b9e11e0028588ad1fbef885cc2a2e0eaa93f25c8e6"
+  },
+  "validation/rerun/raw/test-409-16-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "9a0ed9d3faf0937ec974ccd833f2052dcbdbffe5413abce22a0e840f25bc12d9",
+    "public_sha256": "546b7019069ec343ad83408ea4ce6dd33b84fbe3ea6108e741139b7394444ab0"
+  },
+  "validation/rerun/raw/test-409-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "4a4453d5f9d865bd0e2f861075db1c50a3c1a2d44d20e908d46c16cb39f36767",
+    "public_sha256": "39d3e2857d40eda8310118a546d3f4394c65ae4cd0cb8129014a2cf92dcea117"
+  },
+  "validation/rerun/raw/test-409-16-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "e4e717f5c68be33aef9b47202164fd78f8e02991d1100252e1af7c481fc46b7e",
+    "public_sha256": "8bbe7f212140a27f517dafc253ec48a88957830b3c38bf8d4028d58c02267ced"
+  },
+  "validation/rerun/raw/test-409-16-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "18f4f2290c55b46e4351e977564a346ab08f6a9fae186cc9b174adf96f04c245",
+    "public_sha256": "ce4ab2652c5cd3c3c79e73f723f5db5606fe0cdd663cfb1a7a8eeac0205ef6fb"
+  },
+  "validation/rerun/raw/test-409-16-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "89a79724342b41f6111e38adb33cf7accd5e8e55ba00ce9fc4a3a78454e66dcd",
+    "public_sha256": "6d6c32d72b2f5c840e0da46806702bf0d221950f17210cc80edd56dadcce05ab"
+  },
+  "validation/rerun/raw/test-409-16-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "bf1f7624ee7fbf44d0e6c2e7625744a279c0acd1eb79467e0d147729c8b165ff",
+    "public_sha256": "cf70ddc379645eb4064379f0fac1be795b8d611f311f32e3969ef73ef35e53a3"
+  },
+  "validation/rerun/raw/test-409-4-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "e3e2a4f7bcf78d54da20728baae32a550254c84db4bee3022820fa4aa74f6d2c",
+    "public_sha256": "a26ad06eafddfb9622c602c9e52859dc2b7dea45e1ef8aef49789132bc8ebe8f"
+  },
+  "validation/rerun/raw/test-409-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "7c5c7c8f7745d93f33eab37df953628be68aef85e485b318cd5082a27c476d6c",
+    "public_sha256": "9da07a380d62b4531e249e2e499d6188bbeac1f6e2986dc6e46dcb942361d102"
+  },
+  "validation/rerun/raw/test-409-4-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "c985fb2ced0a621371c9901a23af5ed0bb6f0b4661ae9fbc521de0d7dfadfea2",
+    "public_sha256": "3bfff5d521d160aa1a77d41711556141bff02669c84dc7695898f967e6d7b5fe"
+  },
+  "validation/rerun/raw/test-409-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f7be092812becbffbd19a6e34491ca2fe13334bbd94a15e61bc74ba15117aa50",
+    "public_sha256": "9d0b828780d46daec8d3afcdc1415ef6839257a2b98d824cb73c87bdabaab4e9"
+  },
+  "validation/rerun/raw/test-409-4-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d1d70ce8c0aef71bba9df99222a74f584e8cee14fecca898c6fcd9deba5c3eb8",
+    "public_sha256": "bfb6964851ddc5d8bd82be1d14586ccd230a60fab27ac31cab4031fb25b83ca2"
+  },
+  "validation/rerun/raw/test-409-4-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f32728728456b4f698721efca09e6a4f7bea41c1684808250d0c1ca6b6def63b",
+    "public_sha256": "debd8851a8fc61098aa89f5b937095e743f8e03ce6342a3120916837cf65a519"
+  },
+  "validation/rerun/raw/test-409-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "8eacbd1427bb893bab980a21b67eb1c4baad2a57be9bac36a86f8b47acb17e7f",
+    "public_sha256": "518f246754b0d72fce2933ea521767adc3134cf64571f0d9300a7117c91e927c"
+  },
+  "validation/rerun/raw/test-503-16-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "58a5beb053162fe1d6e6fef2a718292912bf32f44cb072673c656508b66fb03b",
+    "public_sha256": "55bfb1d20a91e478a96ded6dc2afa188a85fb167d7ac7cc54c34f9137cc0f662"
+  },
+  "validation/rerun/raw/test-503-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "a63c8ee7b5c91a5bef03e50373ce8aee54d228fa40452d161352affee37bd67e",
+    "public_sha256": "e4156d07b99798634d6ff7685c51cd137019bf53c6cdeb31604a020c1b26d1ca"
+  },
+  "validation/rerun/raw/test-503-16-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "09ef0832509c748bbe0161b29ccbe166184f2ce8ab827556e6c9b22be09f8b93",
+    "public_sha256": "2acf91c4ae93715890e82a2ef969fb853d697855ec38758c3d00b7228df07de7"
+  },
+  "validation/rerun/raw/test-503-16-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "a67c05bfd94e6e3f85f8a0ff8ffc4167238676d2f8ad9aac4f5747fd0a564ea6",
+    "public_sha256": "7578ddf321529d8ccf2a0717d42f3e882a242fc2887805ad996253bc823bf8da"
+  },
+  "validation/rerun/raw/test-503-16-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "a57687c2427b2edc682684a16b5b9fd4ed6e9072ac51f0cdfd23cc4f7ff21e59",
+    "public_sha256": "e3dad9d3c14b99ad3e727c9fb8655dbd5e7e7c5eb52f287327647e4c1fbaaa90"
+  },
+  "validation/rerun/raw/test-503-16-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "9dbd1519229f8095d104b8df10590772c63d0492cff8de3786f9589f0ca523a0",
+    "public_sha256": "3d6805019d889d677513ca82261d75716988d9e29b2215787fdf5452401e45a7"
+  },
+  "validation/rerun/raw/test-503-16-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "138c954c3814b210445394eed840b2be9fefcbfc76207c6e4c8cddeb6738239a",
+    "public_sha256": "d4ab4a102e5ad8c77147be484fbf53a54639f3ea4691715f7581afe32ad67ad6"
+  },
+  "validation/rerun/raw/test-503-4-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "ef2c1694973aee2c5a0c5b9a4c3c98dd9f256b64914ee87c8f25361cc192af2c",
+    "public_sha256": "550b03a611c8a9bca750fa7e222829236cf20e0dd0dcabb6a942024557548c06"
+  },
+  "validation/rerun/raw/test-503-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "ea455319e11ff008653b5c8fb66e3498219dd33bdb84c3b624f8b9feace2469a",
+    "public_sha256": "ab899d2ae961e1b650bfcbe24dd8aa8a5545b5a479cac2574f68e722b115606b"
+  },
+  "validation/rerun/raw/test-503-4-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "5364a2969e7ec75e436c6c392e0b52cb586db653a7984453074ace394e772549",
+    "public_sha256": "77f61a750da935b256291cb6fe37962aa55c81ed85433db847e7485479bbe3ed"
+  },
+  "validation/rerun/raw/test-503-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "b98bf1db909e45dd7ab22456b6bc58125173f79cf92b2262a0bf36503b3dc469",
+    "public_sha256": "ca970f437ac773971c86faf188cbabfd60f3de97efe1f4480095f01244c81a92"
+  },
+  "validation/rerun/raw/test-503-4-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "1d607be2925bd574bf319607829dfced131d9d9389edb85b1b9def362e9edd75",
+    "public_sha256": "a0a9dd8647775feebe57d69f5b362f7c212ebee83cafe64cf387e257f82bd35d"
+  },
+  "validation/rerun/raw/test-503-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d9bea36c1d06df683ff70d64730665d1c81262320e06f0edd84f3e347e7692b6",
+    "public_sha256": "7474e032dfe89f3f1c238cfa21692f2763c405fda9607b8dd00444155a080d81"
+  },
+  "validation/rerun/raw/test-607-16-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "3c253f4d4178817cfa23faf108caab1e6280e3032f43ce858d3cc6fb3725ff17",
+    "public_sha256": "51d3279e07c6bf16b67142ea79680b4eb7f167f31745a3380290b1758bf9bd29"
+  },
+  "validation/rerun/raw/test-607-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "383c7ba7214eab392ebaa3ff5ffac3dec583aef340648df51f569f1882aa5a7e",
+    "public_sha256": "941c45f71523fa4be419e40a4e38b0b09d2b591fb007be0955ff13bea8bf3c78"
+  },
+  "validation/rerun/raw/test-607-16-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "afd685da5f7b3debe5f8632b14017e2018162b2e97f2f8e2135b576b231663be",
+    "public_sha256": "a8d322b6743536c84dd86a261c91d3fdb2983358c7190cb125cb4011a506b342"
+  },
+  "validation/rerun/raw/test-607-16-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f75d7f6c75cdd178251464054670bd7e5eb1ea753973538f90816b1be0f21fa6",
+    "public_sha256": "c897f1a64f1e9f7265c3cd4d0c3ae49a10dc60e1ea193fd72c1df9d644f36d49"
+  },
+  "validation/rerun/raw/test-607-16-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "6cfcdd406531a90bd4f329846b8ce84c458a76f119e5fbb7051c072b52808036",
+    "public_sha256": "88044493d02c7d00e620c0191a134077705bad6ac796c6da6e0b8054231f66d1"
+  },
+  "validation/rerun/raw/test-607-16-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "6ca930dadd46d94e4c49595cc26b9cb4967a6aa2ec2989590cd2b5ea9dc694e9",
+    "public_sha256": "faaf56b003400b7fa5704d6988b143683fe0f0ca005b274f846c31ed0c9fb2b8"
+  },
+  "validation/rerun/raw/test-607-16-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "3e0acff8e54fe81618d6d093bba8faec5005f74f52a8a21a200860f40105f9b3",
+    "public_sha256": "517a0af9a8c106120ffafd6497e9ff8740c0c24af8f3663b495de058509247c9"
+  },
+  "validation/rerun/raw/test-607-4-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "858576569e5bbad6cd10d6513c0326c12a86877700405b205ac3eebee9bb8c7b",
+    "public_sha256": "b7c1f262302903689cf70b1a12955c5c20004abcbef20f4c28d7a8d0455f92d2"
+  },
+  "validation/rerun/raw/test-607-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "14a986e0e928cbd3ad1db8af46339b69f934ce5db596556d1ca75975e14fba4e",
+    "public_sha256": "b848b33927e9074f7c66130753bfd923c6640e6b35577f08a35d700cf69c5320"
+  },
+  "validation/rerun/raw/test-607-4-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "75401be27d5e288c56dc55d679038906d8de0baf09b24f04244d875838536f21",
+    "public_sha256": "eb1bf9553763d4e7a7c3f20e8162df4e7ad8a8cb5f2754e4df5f41101fff40bf"
+  },
+  "validation/rerun/raw/test-607-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "5ed228f7389cdd68455ed89c35a9389ddc3787edba98f01edecec2a680e03a34",
+    "public_sha256": "545d666546bbbc738e1e32d0974626961fd7d41a1de3cef35f3a35c40e1a1c69"
+  },
+  "validation/rerun/raw/test-607-4-random.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "2a199f81e3b484c3a890d767360155b35d7d5e35dd9c709df3f5abec2cd36131",
+    "public_sha256": "0235cf2e0ae49b88615f7b06040ccaeed1cd7116d2e050ef603d926788096210"
+  },
+  "validation/rerun/raw/test-607-4-serial.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d0a0b96882f18e1c428cfb5011ad7f4634bc2e0646f11bdb902f62e7a5bb6144",
+    "public_sha256": "fa41e98a52dcec131b047f1c8941fb3c7653ebd92c36c1fe59aa84422268ce4f"
+  },
+  "validation/rerun/raw/test-607-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "f407d3ad8c9c51b0f8f64dc442abfa8038f724427eb87df4d40913f5c41d9ac4",
+    "public_sha256": "aaa64e63fcfe95fadced4a9ce8ee28fdf79e38b99e8d9a79f3cfa1819c69d3c3"
+  },
+  "validation/rerun/tables/failures.json": {
+    "field": "diagnostic strings only",
+    "old_sha256": "7c42cc4610c2ddd5840636528650f44169e54535f8b13c4c6c66c22fdef248c7",
+    "public_sha256": "28151072b8d8587423888cf0248e9d39b42ffb2982b46fc6c37e3b58564c34a3"
+  },
+  "validation/spacing/raw/spacing-719-16-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "741f4e677681740214f7b0c0a28acdba246e070b1aef771324638dbb65905ab5",
+    "public_sha256": "33794d445f3a191f2d386b5950bfed2dd246a7a1d0052ef4a4607a4df6923d1b"
+  },
+  "validation/spacing/raw/spacing-719-4-async.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "850994950198e3cc24fbba7491407132b250a63c551b3ef771e8a7bd75986c0d",
+    "public_sha256": "18919fdd618fe8ddfd333669c0caa05e8a89ccf3be846942db93fa653d68c736"
+  },
+  "validation/spacing/raw/spacing-719-4-even.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "8c03c96e5eb1fa19489f01f650155456aa1242ad304c3797a03323161ad028c7",
+    "public_sha256": "d06ed1a0e5b5df191896b5eb1c0fe55f270fac8192b5c5beb2f5d3f96ed4e2d0"
+  },
+  "validation/spacing/raw/spacing-719-4-sync.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "a3b4426587e41d11bbb53ad74a03fd5c6b4caa6728c4e83d3a82565a2895e0c6",
+    "public_sha256": "2df097f33b21fee747446a9d475e10ff0a153da0d1b2b41a9e48fb4260e31d3d"
+  },
+  "validation/spacing/raw/spacing-811-4-coord.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "d3f7207eb1a0e8be0ddcece2881e79f2f30297a0dc526e7129b239c62ddf083b",
+    "public_sha256": "ce1f333973c1d72dc46fea946dec6d6331a5657d64792d95572a5db8371b1e90"
+  },
+  "validation/spacing/raw/spacing-811-4-freq.jsonl": {
+    "field": "failure.error directory prefix only",
+    "old_sha256": "056e7a1fe38f9c28c795850f1dfb4451990bcd803478994bb84ca6cadd36a6f0",
+    "public_sha256": "9a506ad8926933a9f20c406bb63a04b23915f2fdecef4aacab49fe0b6f200aef"
+  },
+  "validation/spacing/tables/failures.json": {
+    "field": "diagnostic strings only",
+    "old_sha256": "d8c8e1f1d37ae5abbbce44768de9e874653b26413d64d63ab16205ae9c1d2522",
+    "public_sha256": "42aab1ea0a18ce1e2c3c6d96e8f5472759db6a61275e7d4439b04890a8c2d2e4"
+  }
+}

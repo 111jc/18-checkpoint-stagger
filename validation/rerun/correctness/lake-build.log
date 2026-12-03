@@ -1,0 +1,5 @@
+ℹ [2/3] Built Recovery
+info: .\.\.\.\Recovery.lean:77:0: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+info: .\.\.\.\Recovery.lean:78:0: 'Snapshot.restore_sound' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Recovery.lean:79:0: 'Snapshot.skip_invalid_prefix' depends on axioms: [propext]
+Build completed successfully.

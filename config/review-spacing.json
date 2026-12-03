@@ -1,0 +1,7 @@
+{
+  "seeds": [719,811,907], "caps_mib_s": [4,16],
+  "faults_ms": {"719":[[163,[0]],[2631,[0,1]]],"811":[[219,[1]],[2687,[0,1]]],"907":[[191,[0]],[2659,[0,1]]]},
+  "period":12,"age_steps":18,"min_gap":6,"overhead_budget":0.05,
+  "target":368,"step_ms":8,"quota_mib_job":24,"timeout_s":40,
+  "wall_age_screen_s":1.30
+}

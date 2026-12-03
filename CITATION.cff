@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software and reproducibility package accompanying the bilingual technical report."
+type: software
+title: "Checkpoint Staggering for Concurrent Training Jobs under a Bounded Recovery Age — Reproducibility Package"
+authors:
+  - family-names: Liang
+    given-names: Jiacong
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/111jc/18-checkpoint-stagger"
+url: "https://github.com/111jc/18-checkpoint-stagger/releases/tag/v1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - checkpoint scheduling
+  - training recovery
+  - shared storage
+  - reproducibility
+abstract: "Software, raw event logs, formal selection proofs and English and Chinese technical reports for a two-process CPU checkpoint experiment. Code, logs and proofs use MIT. The report and original figures use CC BY 4.0. The primary analysis and later timing diagnostics are reported separately."

@@ -1,0 +1,81 @@
+\usepackage{fontspec,amsmath,booktabs,graphicx,url,balance}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{}
+\IfFontExistsTF{Courier New}{\setmonofont{Courier New}}{}
+\newcommand{\V}[1]{\csname num@#1\endcsname}
+\newcommand{\CI}[4]{[\V{lo/#1/#2/#3/#4},\,\V{hi/#1/#2/#3/#4}]}
+\input{generated/numbers}
+\input{generated/performance}
+\input{generated/ledger}
+\input{generated/recovery}
+
+\newcommand{\SlackEquation}{%
+\begin{equation}
+  s_j=(A-a_j)\widehat u_j - S_j/\widehat b .
+  \label{eq:slack}
+\end{equation}}
+\newcommand{\CostEquation}{%
+\begin{equation}
+  R=\sum_{j=1}^{2}(f_j-t_0)=F+D+I+H+B+O .
+  \label{eq:cost}
+\end{equation}}
+
+\newcommand{\PerformanceTable}{%
+\begin{table*}[t]
+\centering
+\caption{\bi{Performance by aggregate write cap. Each cell is the mean of six matched runs.}
+{两种共享写带宽下的性能。每个数值是六个配对运行块的均值。}}
+\label{tab:performance}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{4 MiB/s}&\multicolumn{5}{c}{16 MiB/s}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+\bi{Policy}{策略}&$R$ (s)&$I$ (s)&p99 (ms)&\bi{Redo steps}{重算步数}&\bi{Write (MiB)}{写入 (MiB)}
+&$R$ (s)&$I$ (s)&p99 (ms)&\bi{Redo steps}{重算步数}&\bi{Write (MiB)}{写入 (MiB)}\\
+\midrule
+\RowsPerformance
+\bottomrule
+\end{tabular*}
+\end{table*}}
+
+\newcommand{\LedgerTable}{%
+\begin{table}[t]
+\centering
+\caption{\bi{Failure costs and maximum wall-clock exposure}{故障成本与最大墙钟暴露时间}}
+\label{tab:ledger}
+\footnotesize
+\setlength{\tabcolsep}{3.1pt}
+\begin{tabular}{@{}rlrrrrr@{}}
+\toprule
+\bi{Cap}{带宽}&\bi{Policy}{策略}&\bi{Lost}{丢弃}&$D$&$H$&$B$&\bi{Age}{年龄}\\
+MiB/s&&ms&ms&ms&s&s\\
+\midrule
+\RowsLedger
+\bottomrule
+\end{tabular}
+\end{table}}
+
+\newcommand{\EffectFigure}{%
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.97\columnwidth]{generated/effects.pdf}
+  \caption{\bi{Change in slot time against the designated control. Circles show six paired blocks, squares their means, and bars their 95\% intervals. The dashed line marks the prespecified 5\% reduction.}
+  {协调策略相对预定对照的资源时间变化。空心圆为六个配对块，方块为均值，横线为 95\% 区间。虚线表示预定的 5\% 降幅。}}
+  \label{fig:effects}
+\end{figure}}
+
+\newcommand{\RecoveryTable}{%
+\begin{table}[t]
+\centering
+\caption{\bi{Restored step and subsequent bit-exact updates}{恢复步号和随后逐位相同的更新}}
+\label{tab:recovery}
+\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\bi{Kill boundary}{退出边界}&\bi{Restarts}{重启数}&\bi{Step}{步号}&\bi{Matches}{匹配步数}\\
+\midrule
+\RowsRecovery
+\bottomrule
+\end{tabular}
+\end{table}}

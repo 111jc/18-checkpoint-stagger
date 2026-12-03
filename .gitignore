@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.scratch/
+reproductions/
+proof/.lake/
+validation/tex/*.aux
+validation/tex/*.bbl
+validation/tex/*.log
+validation/rerun/run.log
+validation/spacing/run.log

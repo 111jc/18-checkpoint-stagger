@@ -1,0 +1,5 @@
+{
+  "seeds": [7], "caps_mib_s": [4, 16], "faults_ms": {"7": [[180,[0]],[525,[0,1]]]},
+  "period": 12, "age_steps": 18, "min_gap": 6, "overhead_budget": 0.05, "target": 96,
+  "step_ms": 8, "quota_mib_job": 12, "timeout_s": 20
+}

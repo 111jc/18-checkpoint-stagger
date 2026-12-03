@@ -1,0 +1,44 @@
+{
+  "en": {
+    "labels": {
+      "eq:slack": "1",
+      "tab:performance": "I",
+      "eq:cost": "2",
+      "tab:ledger": "II",
+      "fig:effects": "1",
+      "tab:recovery": "III"
+    },
+    "refs": {
+      "llama": "1",
+      "lockwood": "2",
+      "herault": "3",
+      "xiang": "4",
+      "checkfreq": "5",
+      "dcp": "6",
+      "pccheck": "7",
+      "checkmate": "8"
+    },
+    "compiler_s": 34.17466710000008
+  },
+  "zh": {
+    "labels": {
+      "eq:slack": "1",
+      "eq:cost": "2",
+      "tab:performance": "I",
+      "tab:ledger": "II",
+      "fig:effects": "1",
+      "tab:recovery": "III"
+    },
+    "refs": {
+      "llama": "1",
+      "lockwood": "2",
+      "herault": "3",
+      "xiang": "4",
+      "checkfreq": "5",
+      "dcp": "6",
+      "pccheck": "7",
+      "checkmate": "8"
+    },
+    "compiler_s": 51.779852300009225
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "seed": 101,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 101,
+    "cap": 16,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 101,
+    "cap": 16,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 101,
+    "cap": 16,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 101,
+    "cap": 16,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 16,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 16,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 203,
+    "cap": 16,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 4,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 4,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 307,
+    "cap": 16,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 409,
+    "cap": 16,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 503,
+    "cap": 16,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 4,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "sync",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "random",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "async",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "freq",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "even",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "serial",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  },
+  {
+    "seed": 607,
+    "cap": 16,
+    "method": "coord",
+    "reason": "Traceback (most recent call last):\n  File \"src/bench.py\", line 167, in run\n    raise RuntimeError(\"fault target unavailable on fixed calendar\")\nRuntimeError: fault target unavailable on fixed calendar\n"
+  }
+]

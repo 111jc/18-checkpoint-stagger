@@ -1,0 +1,5 @@
+# Follow-up timing diagnostic, 2026-12-03
+
+The exact calendar rerun reached all 84 cells. It stopped 64 cells at the fixed shock because a target was unavailable. The following diagnostic is specified before inspecting any of its outcomes. Run once on three previously unused blocks, all seven methods, both bandwidths, and the same protected writer. Use the first three original calendar offsets plus 2,000 ms for the second request only, keeping the first request at its original offset. Alternate single victims. Extend the terminal target to 368 (at 8 ms per step even the fastest unfailed job is active at the second request), double the retained-file quota to 24 MiB per job, and allow a 40 s watchdog. Preserve every abort and never replace a cell.
+
+The outcome of interest is whether both fault requests can be delivered and the same deterministic trajectory restored to the terminal commit. Report completion, failure causes, state checks and observed age separately. This is a different, longer workload on three new blocks. Do not pool it with the primary sample, use its timing estimates to select a policy, or impute a missing primary pair.

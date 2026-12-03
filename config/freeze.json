@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-02T11:40:07.324291+00:00",
+  "before_holdout": true,
+  "sha256": {
+    "config/test.json": "b85aaf9920b1ba5fe2f2ef7b1c1f341c8aa28a21cd99b353e2bbc47203254c0b",
+    "config/protocol.md": "df1546ce587287989e6738c5e776040903877c16ce8738448fadb66cf4550506",
+    "src/bench.py": "597bd86aef76a3b1dfd0db13b94cda27e2eba011ead509bbf5d45afa9b5742b0",
+    "src/storage.py": "d1303d0b9ac5a92ad25fda106dbce82779f184fb1ac1e560e2d764af5961ae09",
+    "src/training.py": "8a925dfcc6eb4320c814abec81652b57b8d6ec42d3ddb65c7fc1c694414be3fc",
+    "src/verify.py": "9f9ebe0cdf3ec887f2d34920b425b14c0d393e75965f3e8b7783dc0411aa7acd"
+  }
+}

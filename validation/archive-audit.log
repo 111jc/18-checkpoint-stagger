@@ -1,0 +1,33 @@
+Output: isolated reproduction directory
+
+mid_shard x1
+
+mid_shard x2
+
+pre_commit x1
+
+pre_commit x2
+
+post_commit x1
+
+post_commit x2
+
+reuse x1
+
+reuse x2
+
+8 crash cases, 12 restarts, 32 truth rows, 7 edge cases passed
+
+lake build passed; 32 concrete outcomes match Lean; {'restore_sound': 'propext, Quot.sound', 'skip_invalid_prefix': 'propext'}
+
+14 runs; 0 failed/missing; 42 restarts; 3243 exact state checks; 3103 exact update/loss checks
+
+84 runs; 0 failed/missing; 252 restarts; 19662 exact state checks; 18822 exact update/loss checks
+
+Compiled both manuscripts; shared result fields, 6 labels and 8 references match.
+
+Verified archival hashes and both manuscripts. New outputs: isolated reproduction directory
+
+
+elapsed_s=30.553
+exit=0

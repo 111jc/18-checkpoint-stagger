@@ -1,0 +1,70 @@
+{
+  "Compilers": {
+    "c": {
+      "name": "msvc",
+      "linker": "link",
+      "version": "19.44.35229",
+      "commands": "cl"
+    },
+    "cython": {
+      "name": "cython",
+      "linker": "cython",
+      "version": "3.3.0",
+      "commands": "cython"
+    },
+    "c++": {
+      "name": "msvc",
+      "linker": "link",
+      "version": "19.44.35229",
+      "commands": "cl"
+    }
+  },
+  "Machine Information": {
+    "host": {
+      "cpu": "x86_64",
+      "family": "x86_64",
+      "endian": "little",
+      "system": "windows"
+    },
+    "build": {
+      "cpu": "x86_64",
+      "family": "x86_64",
+      "endian": "little",
+      "system": "windows"
+    }
+  },
+  "Build Dependencies": {
+    "blas": {
+      "name": "scipy-openblas",
+      "found": true,
+      "version": "0.3.34.106.0",
+      "detection method": "pkgconfig",
+      "include directory": "<upstream-wheel-build>/include",
+      "lib directory": "<upstream-wheel-build>/lib",
+      "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+      "pc file directory": "<upstream-wheel-build>/.openblas"
+    },
+    "lapack": {
+      "name": "scipy-openblas",
+      "found": true,
+      "version": "0.3.34.106.0",
+      "detection method": "pkgconfig",
+      "include directory": "<upstream-wheel-build>/include",
+      "lib directory": "<upstream-wheel-build>/lib",
+      "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+      "pc file directory": "<upstream-wheel-build>/.openblas"
+    }
+  },
+  "Python Information": {
+    "path": "<upstream-wheel-build>/python.exe",
+    "version": "3.13"
+  },
+  "SIMD Extensions": {
+    "baseline": [
+      "X86_V2"
+    ],
+    "found": [
+      "X86_V3"
+    ]
+  }
+}

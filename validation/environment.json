@@ -1,0 +1,20 @@
+{
+  "model": "SER8",
+  "manufacturer": "AZW",
+  "ram_bytes": 29841055744,
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "physical_cores": 8,
+  "logical_processors": 16,
+  "os": "Microsoft Windows 11 专业版",
+  "kernel": "10.0.26200",
+  "build": "26200",
+  "file_system": "NTFS",
+  "ssd": "HIKSEMI HS-SSD-CC500/512G",
+  "bus": "NVMe",
+  "python": "Python 3.13.13",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "tex": "Tectonic 0.17.0+20260731",
+  "blas_threads": 1,
+  "gpu_used": false
+}

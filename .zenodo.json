@@ -1,0 +1,12 @@
+{
+  "title": "Checkpoint Staggering for Concurrent Training Jobs under a Bounded Recovery Age — Reproducibility Package",
+  "creators": [{"name": "Liang, Jiacong"}],
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-03",
+  "access_right": "open",
+  "license": "mit",
+  "description": "<p>Reproducibility package accompanying the English and Chinese technical reports by Jiacong Liang (梁家聪). It includes the seven checkpoint policies, deterministic recovery tests, raw per-run logs, paired statistics, Lean 4 proofs, the scientific audit and both PDF and LaTeX editions. The primary experiments and later timing diagnostics are distinguished in AUDIT.md.</p><p>The code, proofs, experimental data and synthetic artifacts use the MIT license. Manuscripts and original figures are licensed under CC BY 4.0. Bilingual editions describe one study. This DOI identifies the software package.</p>",
+  "keywords": ["checkpoint scheduling", "training recovery", "shared storage", "reproducibility"],
+  "related_identifiers": [{"identifier": "https://github.com/111jc/18-checkpoint-stagger/tree/v1.0.0", "relation": "isIdenticalTo", "scheme": "url"}]
+}

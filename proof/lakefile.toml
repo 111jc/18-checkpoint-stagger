@@ -1,0 +1,6 @@
+name = "snapshot"
+version = "1.0.0"
+defaultTargets = ["Recovery"]
+
+[[lean_lib]]
+name = "Recovery"

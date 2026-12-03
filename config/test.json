@@ -1,0 +1,13 @@
+{
+  "seeds": [101,203,307,409,503,607],
+  "caps_mib_s": [4,16],
+  "faults_ms": {
+    "101": [[163,[0]],[631,[0,1]]], "203": [[219,[1]],[687,[0,1]]],
+    "307": [[191,[0]],[659,[0,1]]], "409": [[233,[1]],[703,[0,1]]],
+    "503": [[177,[0]],[673,[0,1]]], "607": [[205,[1]],[647,[0,1]]]
+  },
+  "period": 12, "age_steps": 18, "min_gap": 6, "overhead_budget": 0.05, "target": 96,
+  "step_ms": 8, "quota_mib_job": 12, "timeout_s": 20,
+  "primary_baseline": {"4":"serial", "16":"freq"},
+  "minimum_gain_pct": 5, "job_noninferiority_pct": 10, "wall_age_screen_s": 1.30
+}
